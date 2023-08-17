@@ -1,6 +1,6 @@
-# Paginacion
-## QueryStringParameters
-### Debemos crear una clase para especificar propiedades como el numero de pagina y el tamaño de la misma
+## Paginacion
+### QueryParameters
+Debemos crear una clase para especificar propiedades como el numero de pagina y el tamaño de la misma
 `public class QueryParameters
     {
         const int maxPageSize = 50;
@@ -18,3 +18,5 @@
             }
         }
     }`
+maxPageSize establece el tamaño maximo que puede tener la pagina, en este caso lo tenemos como 50.
+PageNumber nos indica la pagina que queremos ver, por default la establecemos como 1
